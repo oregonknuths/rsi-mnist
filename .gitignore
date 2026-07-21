@@ -1,0 +1,19 @@
+# Data (MNIST lives outside the repo; never commit it)
+data/
+*.pkl
+*.pkl.gz
+*.npz
+
+# Experiment outputs
+runs/
+ledger/*.jsonl
+archive/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
